@@ -1,0 +1,24 @@
+# Terraform state — contains sensitive data, never upload
+terraform/.terraform/
+terraform/.terraform.lock.hcl
+terraform/terraform.tfstate
+terraform/terraform.tfstate.backup
+
+# AWS credentials — never upload
+.aws/
+*.pem
+
+# Docker
+.dockerignore
+
+# Java build output
+lambda/target/
+*.jar
+*.class
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
